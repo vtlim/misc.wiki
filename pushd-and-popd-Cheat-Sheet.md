@@ -18,12 +18,20 @@ For switching between 3+ directories, the tools `pushd` and `popd` can come in h
 
 | command          | purpose                                           |
 |------------------|---------------------------------------------------|
-| `dirs -v`        | examine the stack                                 |
-| `pushd mydir`    | add directory to the stack and `cd` there [1] [2] |
-| `pushd -n mydir` | add directory without going there                 |
+| `dirs -v`        | examine the stack [1]                             |
+| `pushd mydir`    | add directory to top (`1` position) of stack and `cd` there [2] [3] |
+| `pushd -n mydir` | add directory _without_ going there                 |
 | `dirs -c`        | purge the stack                                   |
+| `popd`           | remove `1` position (top) and `cd` there |
+| `popd ~3`        | remove `3` position and `cd` there [4] |
+| `popd +3`        | remove `3` position _without_ going there |
+| `cd ~3`          | `cd` to item 3 in stack without removing it |
 
 
-[1]: You _can_ add relative paths with the `pushd` command but this might break down if your directories are not all in the same level with the same layout.
+[1]: The `0` position should always be your current location.
 
-[2]: It's less straightforward to push multiple directories at once, but it can be done. See [this post](https://unix.stackexchange.com/questions/372672/how-can-i-pushd-a-series-of-directories-in-one-go) on StackExchange.
+[2]: You _can_ add relative paths with the `pushd` command but this might break down if your directories are not all in the same level with the same layout.
+
+[3]: It's less straightforward to push multiple directories at once, but it can be done. See [this post](https://unix.stackexchange.com/questions/372672/how-can-i-pushd-a-series-of-directories-in-one-go) on StackExchange.
+
+[4]: This should supposedly work but it didn't for me.
