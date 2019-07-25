@@ -2,7 +2,7 @@
 
 While working in the terminal, you may find yourself cycling between a few directories. However, it can get cumbersome to remember and navigate the relative paths ("where was that other file again? hm..." `cd ../../` ... *tab* *tab* *tab*).
 
-If you're just jumping back and forth from one directory to another, you can easily do that with `cd -`. I use this so often that I defined an alias `k` for it in my bash profile. On a related note, courtesy of one of my early computational science mentors, I also have an alias `d` to quickly zip up a directory tree. The last relevant shortcut listed here, `fp`, is a bash function rather than an alias. It prints the full path location of a directory or file.
+If you're just jumping back and forth between two directories, you can easily do that with `cd -`. I use this often enough that I defined an alias `k` for it in my bash profile. A related alias, courtesy of one of my early computational science mentors, is `d` to quickly zip up a directory tree. The last relevant shortcut listed here, `fp`, is a bash function rather than an alias. It prints the full path location of a directory or file.
 ```
 alias k='cd -'     # change to previous directory
 alias d='cd ..'    # change to upper directory
